@@ -10,7 +10,7 @@ spring:
 
   jpa:
     hibernate:
-      ddl-auto: none
+      ddl-auto: validate
     show-sql: false
     properties:
       hibernate:
@@ -35,6 +35,10 @@ app:
     expiration-ms: ${JWT_EXPIRATION_MS:86400000}  # 24 hours
   cors:
     allowed-origins: http://localhost:4200
+  encryption:
+    secret: qPFLpHC4oelStNNdvlgPF9W0zFdNjTgvzgfSOAD3Myg=
+    hmac-secret: 8BLCmJiQI9vVw772mhj3eWHNXyjNzB6jNqH5kQ5ZMkw=
+
 
 management:
   endpoints:
