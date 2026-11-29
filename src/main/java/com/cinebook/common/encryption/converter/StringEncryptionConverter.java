@@ -12,9 +12,7 @@ public class StringEncryptionConverter
 
     private final EncryptionService encryptionService;
 
-    public StringEncryptionConverter(
-            EncryptionService encryptionService
-    ) {
+    public StringEncryptionConverter(EncryptionService encryptionService) {
         this.encryptionService = encryptionService;
     }
 
@@ -23,7 +21,6 @@ public class StringEncryptionConverter
         if (attribute == null || attribute.isEmpty()) {
             return attribute;
         }
-
         return encryptionService.encrypt(attribute);
     }
 
@@ -32,7 +29,6 @@ public class StringEncryptionConverter
         if (databaseValue == null || databaseValue.isEmpty()) {
             return databaseValue;
         }
-
         return encryptionService.decrypt(databaseValue);
     }
 }
